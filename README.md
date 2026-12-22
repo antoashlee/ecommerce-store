@@ -1,35 +1,103 @@
 # 🛍️ E-Commerce Store
 
-A responsive and modern e-commerce website built using React.js. Users can browse products, view product details, search and filter products, and manage their shopping cart.
+### A Modern and Responsive Online Shopping Website
+
+An interactive e-commerce web application developed using React.js. Users can browse products, search and filter items, view product details, and manage their shopping cart.
+
+---
 
 ## 🌐 Project Links
 
-- **Live Website:** https://ecommerce-store-wine-six.vercel.app
-- **GitHub Repository:** https://github.com/antoashlee/ecommerce-store
+🔗 **Live Website:** https://ecommerce-store-wine-six.vercel.app
 
-## 📌 Project Overview
+💻 **GitHub Repository:** https://github.com/antoashlee/ecommerce-store
 
-The E-Commerce Store is a frontend web application developed using React.js. It fetches product information from the Fake Store API and displays products in an attractive shopping interface.
+---
 
-The application provides an interactive shopping experience with product browsing, category filtering, search, sorting and shopping cart functionality.
+## 📌 About the Project
+
+The E-Commerce Store is a frontend web application developed using React.js.
+
+The application fetches product information from the Fake Store API and displays products in a modern shopping interface.
+
+Users can explore different product categories, search for products, sort products by price, view product details, and add items to their shopping cart.
+
+The project focuses on creating a user-friendly and responsive shopping experience.
+
+---
+
+## 🎯 Project Objectives
+
+- Develop an interactive e-commerce website using React.js.
+- Understand React components and hooks.
+- Fetch and display product data from an external API.
+- Implement product search and category filtering.
+- Manage shopping cart functionality.
+- Implement page navigation using React Router.
+- Store cart information using localStorage.
+- Deploy the application online using Vercel.
+
+---
 
 ## ✨ Features
 
-- Responsive and attractive user interface.
-- Display products with images, names and prices.
-- Fetch product data using Fake Store API.
+### 🏠 Homepage
+- Attractive and modern homepage.
+- Responsive navigation bar.
+- Product listing.
+- Product images, names, prices and ratings.
+
+### 🔍 Product Search and Filtering
 - Search products by title.
 - Filter products by category.
-- Sort products by price.
-- View individual product details.
+- Sort products by price (low to high).
+- Sort products by price (high to low).
+
+### 📦 Product Details
+- View individual product information.
+- Display product images.
+- Show product description and price.
 - Add products to the shopping cart.
-- Increase and decrease product quantities.
-- Remove products from the cart.
-- Calculate item subtotals and total price.
+
+### 🛒 Shopping Cart
+- Add products to cart.
+- Increase product quantity.
+- Decrease product quantity.
+- Remove products from cart.
+- Calculate individual item subtotals.
+- Calculate the grand total.
 - Display cart item count in the navigation bar.
-- Store cart information using localStorage.
-- Loading and error handling.
-- Page navigation using React Router.
+
+### 💾 Data Persistence
+- Save shopping cart information using localStorage.
+- Maintain cart information after refreshing the browser.
+
+### 📱 Responsive Design
+- User-friendly interface.
+- Responsive layout for different screen sizes.
+- Clean and modern styling.
+
+---
+
+## 📸 Screenshots
+
+### 1. Homepage
+
+![Homepage](screenshots/homepage.png)
+
+### 2. Product Listing
+
+![Products](screenshots/products.png)
+
+### 3. Product Details
+
+![Product Details](screenshots/product-details.png)
+
+### 4. Shopping Cart
+
+![Shopping Cart](screenshots/cart.png)
+
+---
 
 ## 🛠️ Technologies Used
 
@@ -39,130 +107,3 @@ The application provides an interactive shopping experience with product browsin
 | JavaScript | Application logic |
 | HTML5 | Web page structure |
 | CSS3 | Styling and responsive design |
-| React Router DOM | Page navigation |
-| Context API | Cart state management |
-| Fake Store API | Product data |
-| Vercel | Website deployment |
-| Git & GitHub | Version control |
-
-## 🔗 API Used
-
-**Fake Store API**
-
-API endpoint:
-
-https://fakestoreapi.com/products
-
-This API provides product information such as:
-- Product title
-- Price
-- Description
-- Category
-- Product image
-- Rating
-
-## 📂 Project Structure
-
-```text
-ecommerce-store/
-│
-├── public/
-│
-├── src/
-│   ├── assets/
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   └── ProductCard.jsx
-│   │
-│   ├── context/
-│   │   └── CartContext.jsx
-│   │
-│   ├── pages/
-│   │   ├── Home.jsx
-│   │   ├── ProductDetails.jsx
-│   │   ├── Cart.jsx
-│   │   └── NotFound.jsx
-│   │
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
-│
-├── package.json
-└── README.md
-```
-
-## 💻 Installation and Setup
-
-Follow these steps to run the project locally.
-
-### Step 1: Clone the repository
-
-```bash
-git clone https://github.com/antoashlee/ecommerce-store.git
-```
-
-### Step 2: Open the project folder
-
-```bash
-cd ecommerce-store
-```
-
-### Step 3: Install dependencies
-
-```bash
-npm install
-```
-
-### Step 4: Start the development server
-
-```bash
-npm run dev
-```
-
-### Step 5: Open the application
-
-Open the local URL displayed in your terminal, usually:
-
-```text
-http://localhost:5173
-```
-
-## 🚀 Deployment
-
-The application is deployed using Vercel.
-
-The live website is available at:
-
-https://ecommerce-store-wine-six.vercel.app
-
-## 🤖 AI Tools Usage
-
-AI assistance was used during development for:
-- Understanding React concepts and components.
-- Generating and improving frontend code.
-- Troubleshooting development errors.
-- Improving the website design and styling.
-- Understanding GitHub and Vercel deployment.
-
-The application was developed, tested and deployed as part of a learning project.
-
-## 🎯 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- React components and props.
-- React Hooks such as useState and useEffect.
-- Fetch API and asynchronous operations.
-- React Router.
-- Context API and state management.
-- localStorage.
-- Responsive web design.
-- Git and GitHub.
-- Deploying React applications using Vercel.
-
-## 👩‍💻 Developer
-
-**Anto Ashlee**
-
-GitHub: antoashlee
